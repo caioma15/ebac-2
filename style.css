@@ -1,0 +1,67 @@
+body { 
+    background: linear-gradient(180deg, #ffffff 0%, #ffffff 50%, #ffffff 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+    color: #333; 
+    margin: 0;
+}
+
+h1 {
+    color: #000000; 
+    margin-bottom: 0px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+}
+
+p {
+    color: #000000; 
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+#palpite, #botao_chutar {
+    padding: 10px 15px;
+    margin: 20px 5px;
+    border-radius: 5px;
+    border: 1px solid #ccbeff;
+    font-size: 16px;
+}
+
+#Palpite {
+    width: 200px;
+    height: 30px;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+#botao_chutar {
+    background-color: #493397; /* Cinza escuro para o botão */
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#botao_chutar:hover {
+    background-color: rgb(134, 66, 224); /* Fica preto ao passar o mouse */
+}
+
+/* Estilos para as mensagens de resultado e chance */
+#dica_resultado {
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 1.1em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#chances {
+    color: #990000; /* Vermelho para o contador de chances */
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 1.1em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
